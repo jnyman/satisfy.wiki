@@ -1,8 +1,7 @@
-![Symbiont](http://testerstories.com/files/symbiont_small.png)
 <div style="float: left; position: relative">
 <img style="float: left;" src="http://testerstories.com/files/symbiont_small.png" alt="Symbiont Tool">
-# Symbiont
 </div>
+# Symbiont
 
 [![Gem Version](https://badge.fury.io/rb/symbiont.svg)](http://badge.fury.io/rb/symbiont)
 [![License](http://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/jnyman/symbiont/blob/master/LICENSE.txt)
