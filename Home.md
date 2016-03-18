@@ -1,5 +1,6 @@
 <div style="float: left; position: relative">
 <img style="float: left; position: relative" src="http://testerstories.com/files/symbiont_small.png" alt="Symbiont Tool">
+Symbiont
 </div>
 # Symbiont
 
