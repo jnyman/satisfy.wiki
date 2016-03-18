@@ -1,6 +1,6 @@
 <div style="float: left; position: relative">
 <img style="float: left; position: relative" src="http://testerstories.com/files/symbiont_small.png" alt="Symbiont Tool">
-<p style="font-size: 150%">Symbiont</p>
+<p style="display: inline">Symbiont</p>
 </div>
 
 [![Gem Version](https://badge.fury.io/rb/symbiont.svg)](http://badge.fury.io/rb/symbiont)
