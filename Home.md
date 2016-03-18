@@ -1,7 +1,5 @@
-<div style="float: left; position: relative">
-<img src="http://testerstories.com/files/symbiont_small.png" alt="Symbiont Tool">
+<img style="float: left; position: relative" src="http://testerstories.com/files/symbiont_small.png" alt="Symbiont Tool">
 <h1 style="display: inline">Symbiont</h1>
-</div>
 
 [![Gem Version](https://badge.fury.io/rb/symbiont.svg)](http://badge.fury.io/rb/symbiont)
 [![License](http://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/jnyman/symbiont/blob/master/LICENSE.txt)
